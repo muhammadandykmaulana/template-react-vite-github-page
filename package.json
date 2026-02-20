@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "muhammadandykmaulana.github.io/ur_repo_name",
+  "homepage": "username.github.io/ur_repo_name",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
